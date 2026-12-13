@@ -13,7 +13,7 @@ An AI-assisted security and compliance auditor. It parses security policy docume
 - Automated report generation
 - REST API endpoints
 - Dashboard UI
-- Docker containerization
+- Docker containerization.
 
 ## Setup (local)
 1. Clone the repo.
